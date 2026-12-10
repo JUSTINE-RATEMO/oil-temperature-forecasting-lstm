@@ -20,9 +20,7 @@ Each record contains:
 
 For this project we focus on **univariate forecasting of OT**, a classic and well-studied benchmark for sequential models.
 
-**Source:** [https://github.com/zhouhaoyi/ETDataset](https://github.com/zhouhaoyi/ETDataset) (publicly available, CC-BY-4.0)
-
-### Problem Statement (≈ 200 words)
+### Problem Statement 
 
 Accurate short-term forecasting of transformer oil temperature is critical for power-system reliability and preventive maintenance. Oil temperature is a primary indicator of transformer health; sustained high values accelerate insulation ageing and can lead to catastrophic failure. Utilities therefore need reliable 24-hour-ahead forecasts so that load can be redistributed or cooling systems activated before critical thresholds are reached.
 
